@@ -1,0 +1,9 @@
+Pranay Kumar
+Email: pranayride143@gmail.com
+Phone: +91 98765 43210
+
+Summary:
+Experienced Python developer with 3 years building REST APIs using FastAPI and Django. Proficient with PostgreSQL, Docker, AWS, and machine learning workflows using scikit-learn and pandas.
+
+Skills:
+Python, FastAPI, Django, PostgreSQL, Docker, AWS, Pandas, NumPy, scikit-learn, NLP, Git
